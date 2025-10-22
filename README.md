@@ -6,14 +6,14 @@ A flexible, extensible discount calculator system.
 
 ## Table of Contents
 
-- [Features](#-features)
-- [Installation](#-installation)
-- [Quick Start](#-quick-start)
-- [Usage Examples](#-usage-examples)
-- [Discount Types](#-discount-types)
-- [Business Rules](#-business-rules)
-- [Testing](#-testing)
-- [Project Structure](#-project-structure)
+- [Features](#features)
+- [Installation](#installation)
+- [Quick Start](#quick-start)
+- [Usage Examples](#usage-examples)
+- [Discount Types](#discount-types)
+- [Business Rules](#business-rules)
+- [Testing](#testing)
+- [Project Structure](#project-structure)
 
 ---
 
@@ -76,7 +76,13 @@ items = [
 
 # Step 4: Calculate total (best discount applied automatically)
 total = calculator.calculate_total(items)
-print(f"Total after discounts: {total}")  # 1490 EUR
+print(f"Total after discounts: {total}")  # 1440 EUR
+```
+
+Run the script:
+
+```bash
+python main.py
 ```
 
 ---
@@ -294,7 +300,7 @@ Tests cover:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 discount-calculator/
